@@ -55,6 +55,3 @@ This project is configured for easy deployment on **Vercel**.
 3. Add `VITE_GITHUB_TOKEN` to your Vercel project environment variables.
 4. Deploy!
 
-## 📄 License
-
-MIT
